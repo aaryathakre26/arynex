@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b75">
+  <meta name="description" content="Browse and search Arynexpharma finished formulations by product name, dosage type, therapeutic use and packing.">
+  <title>Finish Formulation — Arynexpharma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="finish-formulation.css">
+</head>
+<body class="subpage finish-page">
+  <header class="topbar inner-header">
+    <a class="brand" href="index.html" aria-label="Arynexpharma home"><img class="brand-logo" src="assets/arynexpharma-logo-white.png" alt="Arynexpharma"></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="products.html">Products</a><a class="active" href="finish-formulation.html">Finish Formulation</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+    <a class="button button-small button-dark header-cta" href="contact.html">Contact us <span>↗</span></a>
+  </header>
+  <main>
+    <section class="finish-hero">
+      <div class="finish-hero-inner">
+        <div class="eyebrow"><i></i> ARYNEXPHARMA PRODUCT PORTFOLIO</div>
+        <h1>Finish <em>Formulation.</em></h1>
+        <p>Explore our finished dosage formulations. Search the product list or narrow results by dosage type.</p>
+        <div class="finish-summary"><strong id="total-products">569</strong><span>product listings</span><b></b><span>Searchable product catalogue</span></div>
+      </div>
+    </section>
+    <section class="finish-catalog" aria-labelledby="finish-catalog-title">
+      <div class="finish-heading">
+        <div><div class="eyebrow"><i></i> FINISHED DOSAGE FORMS</div><h2 id="finish-catalog-title">Find a <em>product.</em></h2></div>
+        <p>Use the search field to find a medicine by name or search by dosage, therapeutic use or packing.</p>
+      </div>
+      <div class="finish-controls">
+        <label class="finish-search"><span aria-hidden="true">⌕</span><input id="finish-search" type="search" placeholder="Search product or medicine name..." autocomplete="off"><button id="finish-clear" type="button" aria-label="Clear search" hidden>×</button></label>
+        <label class="finish-select-label"><span>Dosage type</span><select id="dosage-filter"><option value="">All dosage types</option></select></label>
+      </div>
+      <div class="finish-results-bar"><p id="finish-results-count" aria-live="polite">Showing 1–20 of 569 products</p><button type="button" id="finish-reset">Reset filters</button></div>
+      <div class="finish-table-wrap">
+        <table class="finish-table">
+          <thead><tr><th scope="col">Sr. No.</th><th scope="col">Product name</th><th scope="col">Dosage type</th><th scope="col">Therapeutic use</th><th scope="col">Packing</th></tr></thead>
+          <tbody id="finish-table-body"></tbody>
+        </table>
+      </div>
+      <div class="finish-empty" id="finish-empty" hidden><h3>No products found</h3><p>Try a different product name or change the dosage type filter.</p><button type="button" id="finish-empty-reset">Show all products</button></div>
+      <nav class="finish-pagination" id="finish-pagination" aria-label="Product list pages"></nav>
+    </section>
+    <section class="finish-contact"><div><div class="eyebrow light"><i></i> NEED PRODUCT INFORMATION?</div><h2>Let’s talk about<br><em>your requirements.</em></h2></div><a class="button button-light" href="contact.html">Contact our team <span>↗</span></a></section>
+  </main>
+  <footer class="footer"><div class="footer-main"><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/arynexpharma-logo-color.png" alt="Arynexpharma"></a><p>Thoughtful ingredients.<br>Partnership that moves you forward.</p><div class="footer-col"><b>EXPLORE</b><a href="products.html">Products</a><a href="finish-formulation.html">Finish Formulation</a><a href="index.html#quality">Quality</a><a href="about.html">About Arynexpharma</a></div><div class="footer-col"><b>CONNECT</b><a href="contact.html">Contact our team</a><a href="mailto:enquiry@arynexpharma.com">enquiry@arynexpharma.com ↗</a></div></div><div class="footer-bottom"><span>© <span class="year"></span> Arynexpharma. All rights reserved.</span><span>INGREDIENTS FOR WHAT'S NEXT <i>✳</i></span><a href="#top">BACK TO TOP ↑</a></div></footer>
+  <script src="script.js"></script>
+  <script src="finish-formulation-data.js"></script>
+  <script src="finish-formulation.js"></script>
+</body>
+</html>

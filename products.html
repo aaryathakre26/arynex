@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b75">
+  <meta name="description" content="Search Arynexpharma's pharmaceutical APIs, excipients, polymers, salts, antacids, and packaging and machinery solutions.">
+  <title>Products & Categories — Arynexpharma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="products.css">
+</head>
+<body class="subpage products-page">
+  <header class="topbar inner-header">
+    <a class="brand" href="index.html" aria-label="Arynexpharma home"><img class="brand-logo" src="assets/arynexpharma-logo-white.png" alt="Arynexpharma"></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="active" href="products.html">Products</a><a href="finish-formulation.html">Finish Formulation</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+    <a class="button button-small button-dark header-cta" href="contact.html">Contact us <span>↗</span></a>
+  </header>
+  <main>
+    <section class="portfolio-hero">
+      <div class="portfolio-hero-copy">
+        <div class="eyebrow"><i></i> SOURCE DEVELOPMENT · EXPORT · PHARMA RAW MATERIALS</div>
+        <h1>Find the right<br><em>ingredient.</em></h1>
+        <p>Explore our pharmaceutical ingredients, excipients, and packaging and machinery solutions. Search by product name or browse a category.</p>
+        <div class="catalog-search-wrap">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="product-search" type="search" placeholder="Search ingredients, grades, or products…" autocomplete="off" aria-label="Search products">
+          <button id="clear-search" type="button" aria-label="Clear search" hidden>×</button>
+          <kbd>SEARCH</kbd>
+        </div>
+        <div class="portfolio-meta"><span id="portfolio-count">Loading products…</span><span>PACKAGING & MACHINERY AVAILABLE</span></div>
+      </div>
+      <div class="portfolio-hero-art"><img src="assets/hero-jars.png" alt="Pharmaceutical ingredient powder jars"><div class="hero-art-stamp"><span>ARYNEXPHARMA</span><b>Ingredients<br>for what’s next.</b></div></div>
+      <div class="portfolio-orbit orbit-a"></div><div class="portfolio-orbit orbit-b"></div>
+    </section>
+
+    <section class="catalog-section" aria-labelledby="catalog-title">
+      <div class="catalog-topline"><div><div class="eyebrow"><i></i> PRODUCT PORTFOLIO</div><h2 id="catalog-title">Browse by <em>category.</em></h2></div><span class="catalog-hint">SELECT A CATEGORY OR SEARCH ABOVE <b>↓</b></span></div>
+      <div class="category-filters" id="category-filters" aria-label="Filter products by category"></div>
+      <div class="catalog-results"><div><h3 id="results-heading">All products</h3><span id="results-count" aria-live="polite"></span></div><button class="sort-toggle" id="sort-toggle" type="button" aria-label="Sort products alphabetically">A–Z <span>↕</span></button></div>
+      <div class="product-grid-catalog" id="product-grid" aria-live="polite"></div>
+      <div class="load-more-area" id="load-more-area" hidden><div id="load-more-sentinel" aria-hidden="true"></div><p id="load-more-status" aria-live="polite"></p><button type="button" id="load-more-button">Load more products <span>↓</span></button></div>
+      <div class="no-results" id="no-results" hidden><span>⌕</span><h3>No products found</h3><p>Try another search term or select a different category.</p><button type="button" id="reset-catalog">Show all products</button></div>
+    </section>
+    <section class="portfolio-contact"><div><div class="eyebrow light"><i></i> LOOKING FOR SOMETHING SPECIFIC?</div><h2>Let’s find your<br><em>next ingredient.</em></h2><p>Tell us what you are sourcing and our team will help you take the next step.</p></div><a class="button button-light" href="contact.html">Talk to our team <span>↗</span></a></section>
+  </main>
+  <dialog class="enquiry-modal" id="enquiry-modal" aria-labelledby="modal-title">
+    <div class="modal-head"><div class="eyebrow"><i></i> PRODUCT ENQUIRY</div><button class="modal-close" id="close-enquiry-modal" type="button" aria-label="Close enquiry form">×</button></div>
+    <h2 id="modal-title">Ask us about a product</h2>
+    <p class="modal-intro">Your enquiry will open as an email draft to <a href="mailto:enquiry@arynexpharma.com">enquiry@arynexpharma.com</a>.</p>
+    <form class="modal-form" id="modal-contact-form">
+      <input type="hidden" name="product">
+      <div class="form-grid">
+        <label><span class="field-label">Full name <b>*</b></span><input name="name" autocomplete="name" placeholder="Your full name" required></label>
+        <label><span class="field-label">Email <b>*</b></span><input name="email" type="email" autocomplete="email" placeholder="you@company.com" required></label>
+        <label><span class="field-label">Phone no. <small>(optional)</small></span><input name="phone" type="tel" autocomplete="tel" placeholder="Your phone number"></label>
+        <label><span class="field-label">Subject <small>(optional)</small></span><input name="subject" placeholder="Product enquiry"></label>
+        <label class="message-field"><span class="field-label">Message <b>*</b></span><textarea name="message" rows="4" placeholder="Tell us how we can help…" required></textarea></label>
+      </div>
+      <div class="form-submit-row"><p>Fields marked * are required.</p><button class="button button-dark" type="submit">Send enquiry <span>↗</span></button></div>
+      <p class="form-status" id="modal-form-status" aria-live="polite"></p>
+    </form>
+  </dialog>
+  <footer class="footer"><div class="footer-main"><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/arynexpharma-logo-color.png" alt="Arynexpharma"></a><p>Thoughtful ingredients.<br>Partnership that moves you forward.</p><div class="footer-col"><b>EXPLORE</b><a href="products.html">Products</a><a href="finish-formulation.html">Finish Formulation</a><a href="index.html#quality">Quality</a><a href="about.html">About Arynexpharma</a></div><div class="footer-col"><b>CONNECT</b><a href="contact.html">Contact our team</a><a href="mailto:enquiry@arynexpharma.com">enquiry@arynexpharma.com ↗</a></div></div><div class="footer-bottom"><span>© <span class="year"></span> Arynexpharma. All rights reserved.</span><span>INGREDIENTS FOR WHAT'S NEXT <i>✳</i></span><a href="#top">BACK TO TOP ↑</a></div></footer>
+  <script src="script.js"></script>
+  <script src="products.js"></script>
+</body>
+</html>

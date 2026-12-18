@@ -1,0 +1,3985 @@
+[
+  {
+    "srNo": 1,
+    "productName": "Abatacept Powder For Injection 250 Mg",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 2,
+    "productName": "Aceclofenac 100 Mg+ Paracetamol 325mg & Chlorzoxazone 250mg Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Analgesic",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 3,
+    "productName": "Aceclofenac Injection 150mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 4,
+    "productName": "Acetaminophen Tablets USP 500 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anesthesia",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 5,
+    "productName": "Acetyl Salicylic Acid 81mg & Clopidogrel 75mg Capsules",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 6,
+    "productName": "Acetylcysteine Inj. (2ml/5ml) 200mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Respiratory",
+    "packing": "5x5ml Amp"
+  },
+  {
+    "srNo": 7,
+    "productName": "Aciclovir Tablets BP 200 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anthelmintic",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 8,
+    "productName": "Aciclovir Tablets BP 400 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti - Asthmatic",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 9,
+    "productName": "Aciclovir Tablets BP 800 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti - Biotics",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 10,
+    "productName": "Acitretin Capsules 25 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Dermatology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 11,
+    "productName": "Activated Charcoal Powder",
+    "dosageType": "Powder",
+    "therapeuticUse": "Dermatology",
+    "packing": "100gm"
+  },
+  {
+    "srNo": 12,
+    "productName": "Acyclovir Injection 250 Mg/500mg",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 13,
+    "productName": "Adenosine Injection Ip 3 Mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Cardiology",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 14,
+    "productName": "Adrnaline Bitartrate Injection 1mg/1ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Critical Care",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 15,
+    "productName": "Albendazole Oral Suspension BP 200 Mg/ 5ml",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 16,
+    "productName": "Albendazole Tablets USP 400 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti - Diabetic",
+    "packing": "10x1 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 17,
+    "productName": "Alumina, Magnesia & Simethicone Suspension USP",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "100ml, 200ml"
+  },
+  {
+    "srNo": 18,
+    "productName": "Alumina, Magnesia, Sodium Carboxymethylcellulose & Simethicone Suspension",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "100ml, 200ml"
+  },
+  {
+    "srNo": 19,
+    "productName": "Amikacin Sulphate Injection 100mg/2ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 20,
+    "productName": "Amikacin Sulphate Injection 250mg/2ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 21,
+    "productName": "Amikacin Sulphate Injection 500mg/2ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 22,
+    "productName": "Amiodaron Concentrate Inj. 3ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Cardiology",
+    "packing": "5x3ml Amp"
+  },
+  {
+    "srNo": 23,
+    "productName": "Amlodipine & Valsartan Tablets USP 5mg/160 Mg, 5mg/320 Mg,10mg/160 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "3x10’ Alu-Alu Blister"
+  },
+  {
+    "srNo": 24,
+    "productName": "Amlodipine Besylate 5mg & Lisinopril 10mg Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti - Malarials",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 25,
+    "productName": "Amlodipine Besylate Tablets USP 5 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti - Microbials",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 26,
+    "productName": "Amodiaquine Suspension",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 27,
+    "productName": "Amoxicillin & Potassium Clavulanate Oral Suspension – 281.25 Mg",
+    "dosageType": "Dry Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "30,60,70,100 Ml - Hdpe / Glass Bottle"
+  },
+  {
+    "srNo": 28,
+    "productName": "Amoxicillin & Cloxacillin Capsules - 500 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Pvc Blister, Bulk Pack 500/1000 Hdpe"
+  },
+  {
+    "srNo": 29,
+    "productName": "Amoxicillin & Potassium Clavulanate Oral Suspension – 228.5 Mg",
+    "dosageType": "Dry Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "30,60,70,100 Ml - Hdpe / Glass Bottle"
+  },
+  {
+    "srNo": 30,
+    "productName": "Amoxicillin & Potassium Clavulanate Oral Suspension – 156.25 Mg",
+    "dosageType": "Dry Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "30,60,70,100 Ml - Hdpe / Glass Bottle"
+  },
+  {
+    "srNo": 31,
+    "productName": "Amoxicillin & Potassium Clavulanate Oral Suspension – 312.5 Mg",
+    "dosageType": "Dry Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "30,60,70,100 Ml - Hdpe / Glass Bottle"
+  },
+  {
+    "srNo": 32,
+    "productName": "Amoxicillin & Potassium Clavulanate Oral Suspension– 457 Mg",
+    "dosageType": "Dry Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "30,60,70,100 Ml - Hdpe / Glass Bottle"
+  },
+  {
+    "srNo": 33,
+    "productName": "Amoxicillin & Potassium Clavulanate Tablets -625 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti - Viral",
+    "packing": "6's , 7's (3 Packing Style) , 8's , 10's Alu-Alu Blister"
+  },
+  {
+    "srNo": 34,
+    "productName": "Amoxicillin & Potassium Clavulanate Tablets –1000 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Ayurvedic Cough Syrup",
+    "packing": "6's , 7's (3 Packing Style) , 8's , 10's Alu-Alu Blister"
+  },
+  {
+    "srNo": 35,
+    "productName": "Amoxicillin & Potassium Clavulanate Tablets –1062.5 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiovascular Products",
+    "packing": "6's , 7's (3 Packing Style) , 8's , 10's Alu-Alu Blister"
+  },
+  {
+    "srNo": 36,
+    "productName": "Amoxicillin & Potassium Clavulanate Tablets –1125 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "CNS Range",
+    "packing": "6's , 7's (3 Packing Style) , 8's , 10's Alu-Alu Blister"
+  },
+  {
+    "srNo": 37,
+    "productName": "Amoxicillin & Potassium Clavulanate Tablets –375 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Contraception",
+    "packing": "6's , 10's Alu-Alu Blister"
+  },
+  {
+    "srNo": 38,
+    "productName": "Amoxicillin & Potassium Clavulanate Tablets –562.5",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Corticosteroid",
+    "packing": "6's , 7's (3 Packing Style) , 8's , 10's Alu-Alu Blister"
+  },
+  {
+    "srNo": 39,
+    "productName": "Amoxicillin Capsules - 250 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Pvc Blister, Bulk Pack 500/1000 Hdpe"
+  },
+  {
+    "srNo": 40,
+    "productName": "Amoxicillin Capsules - 500 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Pvc Blister, Bulk Pack 500/1000 Hdpe"
+  },
+  {
+    "srNo": 41,
+    "productName": "Amoxicillin Oral Suspension - 125 Mg",
+    "dosageType": "Dry Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "30,60,70,100 Ml - Pet / Hdpe / Glass Bottle"
+  },
+  {
+    "srNo": 42,
+    "productName": "Amoxicillin Oral Suspension - 250 Mg",
+    "dosageType": "Dry Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "30,60,70,100 Ml - Pet / Hdpe / Glass Bottle"
+  },
+  {
+    "srNo": 43,
+    "productName": "Amoxicillin Tablets Film Coated - 250 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Critical Care",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 44,
+    "productName": "Amoxicillin Tablets Film Coated- 500 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Dermatology Products",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 45,
+    "productName": "Amoxycillin & Potassium Clavulanate Inj. 150mg/300mg/1.2 Gm",
+    "dosageType": "Beta –Lactams / Carbapenem Injection",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "150mg / 300mg / 1.2gm Vial With Wfi"
+  },
+  {
+    "srNo": 46,
+    "productName": "Amoxycillin & Sulbactam For Inj. 1.5gm",
+    "dosageType": "Beta –Lactams / Carbapenem Injection",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "1.5gm Vial With Wfi"
+  },
+  {
+    "srNo": 47,
+    "productName": "Ampicillin Inj. 500mg",
+    "dosageType": "Beta –Lactams / Carbapenem Injection",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "500mg Vial With Wfi"
+  },
+  {
+    "srNo": 48,
+    "productName": "Ampicillin & Cloxacillin For Inj 500 Mg",
+    "dosageType": "Beta –Lactams / Carbapenem Injection",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "500mg Vial With Wfi"
+  },
+  {
+    "srNo": 49,
+    "productName": "Ampicillin & Cloxacillin Capsules - 500 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Pvc Blister, Bulk Pack 500/1000 Hdpe"
+  },
+  {
+    "srNo": 50,
+    "productName": "Ampicillin & Cloxacillin Oral Suspension – 250 Mg",
+    "dosageType": "Dry Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "30,60,70,100 Ml - Pet / Hdpe / Glass Bottle"
+  },
+  {
+    "srNo": 51,
+    "productName": "Ampicillin Capsules - 250 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Pvc Blister, Bulk Pack 500/1000 Hdpe"
+  },
+  {
+    "srNo": 52,
+    "productName": "Ampicillin Capsules - 500 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Pvc Blister, Bulk Pack 500/1000 Hdpe"
+  },
+  {
+    "srNo": 53,
+    "productName": "Ampicillin Oral Suspension – 125 Mg",
+    "dosageType": "Dry Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "30,60,70,100 Ml - Pet / Hdpe / Glass Bottle"
+  },
+  {
+    "srNo": 54,
+    "productName": "Ampicillin Oral Suspension – 250 Mg",
+    "dosageType": "Dry Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "30,60,70,100 Ml - Pet / Hdpe / Glass Bottle"
+  },
+  {
+    "srNo": 55,
+    "productName": "Ampicillin Tablets Film Coated - 250 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Diuretic",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 56,
+    "productName": "Ampicillin Tablets Film Coated- 500 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Erectile Dysfunction",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 57,
+    "productName": "Ampicillin&Sulbactam For Inj. 1.5 Gm",
+    "dosageType": "Beta –Lactams / Carbapenem Injection",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "1.5gm Vial With Wfi"
+  },
+  {
+    "srNo": 58,
+    "productName": "Analgin Injection 500mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 59,
+    "productName": "Artemether & Lumefantrine Oral Suspension",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "30ml, 60ml"
+  },
+  {
+    "srNo": 60,
+    "productName": "Artemether & Lumefantrine Dry Powder For Oral Suspension",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "30ml, 60ml"
+  },
+  {
+    "srNo": 61,
+    "productName": "Artemether & Lumefantrine Dry Powderfor Oral Suspension",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "30ml, 60ml"
+  },
+  {
+    "srNo": 62,
+    "productName": "Artemether & Lumefantrine Dry Syrup",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "30ml, 60ml"
+  },
+  {
+    "srNo": 63,
+    "productName": "Artemether 20mg & Lumefantrine 120mg Dispersibletablets (Uncoated Dispersible)",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Gastroenterology Products",
+    "packing": "10x1x6 Alu-Alu Blister"
+  },
+  {
+    "srNo": 64,
+    "productName": "Artemether 20mg & Lumefantrine 120mg Tablets (Uncoated)",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x1x6 Alu-Alu Blister"
+  },
+  {
+    "srNo": 65,
+    "productName": "Artemether 240mg & Lumefantrine1440 Mg Powder For Oral Suspension",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "30ml, 60ml"
+  },
+  {
+    "srNo": 66,
+    "productName": "Artemether 40mg & Lumefantrine 240mg Tablets (Uncoated)",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x2x6 Alu-Alu Blister"
+  },
+  {
+    "srNo": 67,
+    "productName": "Artemether 80mg & Lumefantrine 480mg Tablets (Uncoated)",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x1x6 Alu-Alu Blister"
+  },
+  {
+    "srNo": 68,
+    "productName": "Artemether Injection 80 Mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 69,
+    "productName": "Artesunate Injection 30mg/60mg/ 120 Mg",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 70,
+    "productName": "Ascobic Acid Injection 1500mg/6ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Supplements",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 71,
+    "productName": "Ascorbic Acid Tablets BP 500 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Supplements",
+    "packing": "10x10 Alu-Alu Strip"
+  },
+  {
+    "srNo": 72,
+    "productName": "Aspirin Tablets BP 81 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 73,
+    "productName": "Atenolol Tablets BP 50 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 74,
+    "productName": "Atorvastatin & Fenofibrate Tablets 10mg/160mg, 20mg/160mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 75,
+    "productName": "Atorvastatin Calcium Tablets USP 10mg, 20mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 76,
+    "productName": "Atorvastatin Tablets 10 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 77,
+    "productName": "Atorvastatin Tablets 40 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 78,
+    "productName": "Atracurium Besylate Inj. 25mg/2.5ml,50mg/5ml,100mg/10ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anesthesiology",
+    "packing": "5x2.5ml Amp"
+  },
+  {
+    "srNo": 79,
+    "productName": "Atropine Sulfate Injectionip 0.6mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Critical Care",
+    "packing": "5x1ml Amp"
+  },
+  {
+    "srNo": 80,
+    "productName": "Azithromycin Dry Powder For Oral Suspension USP 200 Mg",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "15ml"
+  },
+  {
+    "srNo": 81,
+    "productName": "Azithromycin Dry Syrup 100 Mg",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "15ml, 30ml"
+  },
+  {
+    "srNo": 82,
+    "productName": "Azithromycin Dry Syrup 200 Mg",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "15ml"
+  },
+  {
+    "srNo": 83,
+    "productName": "Azithromycin Injection Ip 500 Mg",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 84,
+    "productName": "Azithromycin Oral Suspension 200 Mg/5ml",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "15ml, 30ml"
+  },
+  {
+    "srNo": 85,
+    "productName": "Azithromycin Oral Suspension B.P. 100Mg.",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "15ml, 30ml"
+  },
+  {
+    "srNo": 86,
+    "productName": "Azithromycin Oral Suspension B.P. 200Mg.",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "15ml"
+  },
+  {
+    "srNo": 87,
+    "productName": "Azithromycin Tablets USP 250 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x1x6 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 88,
+    "productName": "Azithromycin Tablets USP 500 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x1x3 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 89,
+    "productName": "Aztreonam For Inj. 500mg / 1000mg",
+    "dosageType": "Beta –Lactams / Carbapenem Injection",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "500mg / 1 Gm Vial With Wfi"
+  },
+  {
+    "srNo": 90,
+    "productName": "Aztreonam For Injection USP 1 Gm,500gm ,250 Gm",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 91,
+    "productName": "Aztreonam Injection 500mg/1gm",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 92,
+    "productName": "Beclomethasone Dipropionate , Clotrimazole & Neomycin Sulphate Cream",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "15gm, 30gm"
+  },
+  {
+    "srNo": 93,
+    "productName": "Benzoic Acid Powder",
+    "dosageType": "Powder",
+    "therapeuticUse": "Dermatology",
+    "packing": "100gm"
+  },
+  {
+    "srNo": 94,
+    "productName": "Benzyl Benzoate Application BP 25% W/V",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 95,
+    "productName": "Betamethasone Injection Ip 4 Mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Respiratory",
+    "packing": "5x1ml Amp"
+  },
+  {
+    "srNo": 96,
+    "productName": "Betamethasone Valerate Cream BP 0.1%W/W",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "15gm, 20gm"
+  },
+  {
+    "srNo": 97,
+    "productName": "Bisoprolol Fumarate Tablets USP 2.5mg, 5mg, 10mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 98,
+    "productName": "Bromfenac Ophthalmic Solution Bromfenac 0.9 Mg",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 99,
+    "productName": "Bromhexine Tablets 8 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Respiratory",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 100,
+    "productName": "Bupropion Hcl Extended-Release Tablets USP 100mg, 150mg, 200mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "CNS",
+    "packing": "10x10 Alu-Alu Strip"
+  },
+  {
+    "srNo": 101,
+    "productName": "Calamine Powder 100% W/W",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 102,
+    "productName": "Calcium & Vitamin D3 Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 103,
+    "productName": "Calcium Chloride 10 Ml 1.36meq",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Supplements",
+    "packing": "Pfs"
+  },
+  {
+    "srNo": 104,
+    "productName": "Calcium Gluconate &Calcium Lactobionate Injection 50 Mg & 8705 Mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Supplements",
+    "packing": "5x10ml Amp"
+  },
+  {
+    "srNo": 105,
+    "productName": "Captopril Tablets BP 25 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 106,
+    "productName": "Carboprost Tromethamine Injection 500 Mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Gynecology",
+    "packing": "1x1ml Amp"
+  },
+  {
+    "srNo": 107,
+    "productName": "Carboxymethylcellulose Sodium Eye Drops 0.5% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 108,
+    "productName": "Carboxymethylcellulose Sodium Eye Drops 1.0% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 109,
+    "productName": "Cefazolin Sodium Injection",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 110,
+    "productName": "Cefepime Hcl & Sulbactam For Inj. 1.5gm/3gm",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 111,
+    "productName": "Cefepime Hcl & Tazobactam For Inj. 281.25 Mg/562.5 Mg/1.125 Gm./2.25 Gm.",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 112,
+    "productName": "Cefepime Inj. 250mg/ 1gm / 2gm",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 113,
+    "productName": "Cefepirome Inj. 1 Gm",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 114,
+    "productName": "Cefoperazone & Sulbactam For Inj.(2:1) 750mg/1.5gm/3gm",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 115,
+    "productName": "Cefoperazone & Sulbactam Forinj. (1:1) 500mg/1gm/2gm",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 116,
+    "productName": "Cefoperazone & Tazobactam For Inj. 1.125 Gm",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 117,
+    "productName": "Cefoperazone Inj. 1gm",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 118,
+    "productName": "Cefotaxime Inj. 250mg/500mg/1000mg",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 119,
+    "productName": "Ceftazidime & Tazobactam For Inj. 281.25 Mg/562.5 Mg/1.125gm",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 120,
+    "productName": "Ceftazidime For Inj. 125 Mg/250mg /500mg/1000mg",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 121,
+    "productName": "Ceftazidime & Sulbactam Injection 750 Mg/1.5 Gm",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 122,
+    "productName": "Ceftizoxime & Sulbactam Injection 1.5 Gm.",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 123,
+    "productName": "Ceftizoxime + Sulbactum 1.5gm",
+    "dosageType": "Beta –Lactams / Carbapenem Injection",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "1.5gm Vial With Wfi"
+  },
+  {
+    "srNo": 124,
+    "productName": "Ceftizoxime 1gm/2gm",
+    "dosageType": "Beta –Lactams / Carbapenem Injection",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "1gm Vial With Wfi"
+  },
+  {
+    "srNo": 125,
+    "productName": "Ceftizoxime For Injection USP 250 Mg/1000 Mg /2gm",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 126,
+    "productName": "Ceftriaxone Inj. 125mg/250mg/500mg/1gm/2gm",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 127,
+    "productName": "Ceftriaxone & Sulbactam For Inj. 375mg/ 750mg/ 1.5gm",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 128,
+    "productName": "Ceftriaxone & Tazobactam For Inj. 281.25 MG/562.5 mg/1.125GM",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 129,
+    "productName": "Cefuroxime & Sulbactam For Injection 1.125 Gm/ 1.5 Gm. / 2.25 Gm",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 130,
+    "productName": "Cefuroxime Sodium inj. 250 Mg750mg/1500mg",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 131,
+    "productName": "Cepirome & Sulbactam Injection 1.5 Gm.",
+    "dosageType": "Cephalosporins (Dry Powder Injection)",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 132,
+    "productName": "Cerebroprotein Hydrolysat Inj. 60mg",
+    "dosageType": "General Injections",
+    "therapeuticUse": "CNS",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 133,
+    "productName": "Cerebroprotein Hydrolysate Injection 60 Mg",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "CNS",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 134,
+    "productName": "Cetirizine Hydrochloride 5mg, Paracetamol 500mg & Phenylephrine 5mg Hydrochloride Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Respiratory",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 135,
+    "productName": "Cetirizine Oral Solution BP 5 Mg",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Respiratory",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 136,
+    "productName": "Cetirizine Tablets BP 10 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Respiratory",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 137,
+    "productName": "Chewable Ascorbic Acid Tablets BP 250 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Supplements",
+    "packing": "10x10 Alu-Alu Strip"
+  },
+  {
+    "srNo": 138,
+    "productName": "Chloramphenicol 5%W/V,Beclometasone Dipropionate 0.025%W/V,Clotrimazole 1%W/V & LignocaineHydrochloride2%V/V",
+    "dosageType": "Ear Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 139,
+    "productName": "Chlorhexidine Mouthwash BP",
+    "dosageType": "Mouthwash",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 140,
+    "productName": "Chloromphenicol Sodium Succinate 1 Gm.",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 141,
+    "productName": "Chloroquine Phosphate Suspension",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "60ml"
+  },
+  {
+    "srNo": 142,
+    "productName": "Chlorphenamine Tablets BP 4 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Respiratory",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 143,
+    "productName": "Choline Salicylate, Lignocaine Hcl & Benzalkonium Chloride Gel",
+    "dosageType": "Cream",
+    "therapeuticUse": "Pain Management",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 144,
+    "productName": "Choramphenicol 0.5% W/V + Hydroxy Propyl Methyl Cellulose 0.25% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml, 10ml"
+  },
+  {
+    "srNo": 145,
+    "productName": "Cinacalcet Hydrochloride Tablets 30mg, 60mg,90mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Supplements",
+    "packing": "1x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 146,
+    "productName": "Ciprofloxacin 0.3% W/V + Hydroxypropyl Methylcellulose 0.25% W/V",
+    "dosageType": "Ear/Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 147,
+    "productName": "Ciprofloxacin For Oral Suspension 250 Mg/ 5 Ml",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 148,
+    "productName": "Ciprofloxacin Tablets BP 250 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 149,
+    "productName": "Ciprofloxacin Tablets BP 500 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 150,
+    "productName": "Citicoline Injection (2ml,4ml) 250mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "CNS",
+    "packing": "1x4ml Amp"
+  },
+  {
+    "srNo": 151,
+    "productName": "Citicoline Tablets 500 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "CNS",
+    "packing": "1x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 152,
+    "productName": "Clarithromycin 500 Mg",
+    "dosageType": "Beta –Lactams / Carbapenem Injection",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "500mg Vial With Wfi"
+  },
+  {
+    "srNo": 153,
+    "productName": "Clarithromycin Tablets BP 500 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 154,
+    "productName": "Clindamycin Capsules BP 300 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 155,
+    "productName": "Clindamycin Phosphate Gel 1% W/W",
+    "dosageType": "Gel",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 156,
+    "productName": "Clindamycin Phosphate Gel USP 1% W/W",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 157,
+    "productName": "Clindamycin Phosphate Injection(2ml,4ml) 150mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "2x4ml Amp"
+  },
+  {
+    "srNo": 158,
+    "productName": "Clobetasol Propionate Cream USP 0.05% W/W",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "15gm, 30gm"
+  },
+  {
+    "srNo": 159,
+    "productName": "Clobetasol Propionate, Gentamycin Sulphate, Miconazole Nitrate, Zinc Oxide & Borax Cream",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "15gm, 30gm"
+  },
+  {
+    "srNo": 160,
+    "productName": "Clobetasol Propionate, Miconazole Nitrate, Gentamicin Sulphate & Zinc Oxide Cream",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 161,
+    "productName": "Clopidogrel Tablets USP 75 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 162,
+    "productName": "Clotrimazole Cream BP 1% W/W",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 163,
+    "productName": "Clotrimazole Dusting Powder 1% W/W",
+    "dosageType": "Powder",
+    "therapeuticUse": "Dermatology",
+    "packing": "100gm"
+  },
+  {
+    "srNo": 164,
+    "productName": "Clotrimazole Vaginal Cream USP 1% W/W",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 165,
+    "productName": "Clotrimazole Vaginal Cream USP 2% W/W",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 166,
+    "productName": "Clotrimazole With Zinc Oxide Dusting Powder",
+    "dosageType": "Powder",
+    "therapeuticUse": "Dermatology",
+    "packing": "75gm"
+  },
+  {
+    "srNo": 167,
+    "productName": "Clotrimazole, Betamethasone & Neomycin Cream",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 168,
+    "productName": "Clotrimazole, Betamethasone Dipropionate & Neomycin Sulphate Cream",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 169,
+    "productName": "Cloxacillin Capsules - 500 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Pvc Blister, Bulk Pack 500/1000 Hdpe, 10x1x10 Alu Alu"
+  },
+  {
+    "srNo": 170,
+    "productName": "Cloxacillin Capsules -250 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Pvc Blister, Bulk Pack 500/1000 Hdpe"
+  },
+  {
+    "srNo": 171,
+    "productName": "Colistimethate Sodium For Inj. 1miu/2miu/3miu",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 172,
+    "productName": "Colistimethate Sodium For Injection Ip 1miu/2miu/3miu &4.5miu",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 173,
+    "productName": "Conc. Nitroglycerin Solution For Injection 5mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Cardiology",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 174,
+    "productName": "Cyproheptadine Tablets BP 4 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Respiratory",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 175,
+    "productName": "Cyproheptadine With B Complex Syrup",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Supplements",
+    "packing": "100ml, 200ml"
+  },
+  {
+    "srNo": 176,
+    "productName": "Cyproheptadine With Multivitamin Syrup",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Supplements",
+    "packing": "200ml"
+  },
+  {
+    "srNo": 177,
+    "productName": "Dapagliflozin & Metformin HydrochlorideExtended-Release Tablets 5mg/500mg, 5mg/1000mg, 10mg/500mg, 10mg/1000mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Diabetology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 178,
+    "productName": "Dapagliflozin Tablets 5mg, 10mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Diabetology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 179,
+    "productName": "Dapoxetine Tablets 30 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Urology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 180,
+    "productName": "Dapoxetine Tablets 60 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Urology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 181,
+    "productName": "Daptomycin Powder For ConcentrateFor Solution For Infution 350 Mg/500 Mg",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 182,
+    "productName": "Deflazacort Tablets 1 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Dermatology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 183,
+    "productName": "Deflazacort Tablets 6 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Dermatology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 184,
+    "productName": "Desloratadine Tablets USP 5 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Respiratory",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 185,
+    "productName": "Dexamethasone Sodium Phosphate Injection 4mg/Ml ,8mg/2ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x2ml Amp"
+  },
+  {
+    "srNo": 186,
+    "productName": "Dextromethorphan Hydrobromide Oral Suspension 30 Mg",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Respiratory",
+    "packing": "60ml, 100ml"
+  },
+  {
+    "srNo": 187,
+    "productName": "Dextromethorphan Hydrobromide, Phenylephrine Hydrochloride & Chlorpheniramine Maleate Syrup",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Respiratory",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 188,
+    "productName": "Diclofenac Diethyl Amine, Linseed Oil, Methyl Salicylate & Menthol Gel",
+    "dosageType": "Cream",
+    "therapeuticUse": "Pain Management",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 189,
+    "productName": "Diclofenac Diethyl Amine, Linseed Oil, Methyl Salicylate &Capsaicin Gel",
+    "dosageType": "Gel",
+    "therapeuticUse": "Pain Management",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 190,
+    "productName": "Diclofenac Diethyl Amine, Methyl Salicylate & Menthol Gel",
+    "dosageType": "Gel",
+    "therapeuticUse": "Pain Management",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 191,
+    "productName": "Diclofenac Diethylamine, Linseed Oil, Methyl Salicylate & Menthol Gel",
+    "dosageType": "Cream",
+    "therapeuticUse": "Pain Management",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 192,
+    "productName": "Diclofenac Gel BP 1.00% W/W",
+    "dosageType": "Gel",
+    "therapeuticUse": "Pain Management",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 193,
+    "productName": "Diclofenac Potassium 50mg & Paracetamol 325mg Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 194,
+    "productName": "Diclofenac Potassium 50mg & Paracetamol 500mg Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 195,
+    "productName": "Diclofenac Potassium 50mg + Paracetamol 500mg + Chorzoxazone 250mg Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 196,
+    "productName": "Diclofenac Potassium Tablets USP 50 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 197,
+    "productName": "Diclofenac Sodium & Dicyclomine Hcl Injection Diclofenac 50mg/Ml & Dicyclomine 20mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 198,
+    "productName": "Diclofenac Sodium Injection 75mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 199,
+    "productName": "Diclofenac Sodium 50mg & Paracetamol 325mg Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 200,
+    "productName": "Diclofenac Sodium 50mg, Paracetamol 325mg & Chlorzoxazone 250mg Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 201,
+    "productName": "Diclofenac Sodium Injection 25mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 202,
+    "productName": "Diclofenac Sodium Tablets 100 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister & 10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 203,
+    "productName": "Diclofenac Sodium Tablets 50 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister & 10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 204,
+    "productName": "Dicyclomine Hydrochloride 10mg & Simethicone 40mg Oral Suspension",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "60ml"
+  },
+  {
+    "srNo": 205,
+    "productName": "Digestive Enzyme Liquid",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "200ml"
+  },
+  {
+    "srNo": 206,
+    "productName": "Digoxin Tablets BP 0.25mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 207,
+    "productName": "Diosmin + Hesperidin Tablets 450mg/50mg, 900mg/100mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 208,
+    "productName": "Disodium Pamidronate Injection 30mg/60mg/90mg",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 209,
+    "productName": "Dispersible Amoxicillin Tablets - 125 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 210,
+    "productName": "Dispersible Amoxicillin Tablets - 250 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 211,
+    "productName": "Dobutamine Injection USP 50mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Cardiology",
+    "packing": "5x5ml Amp"
+  },
+  {
+    "srNo": 212,
+    "productName": "Dopamine Hcl Injection 40mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Cardiology",
+    "packing": "5x5ml Amp"
+  },
+  {
+    "srNo": 213,
+    "productName": "Dortaverine Hcl Injection 40mg/2ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x2ml Amp"
+  },
+  {
+    "srNo": 214,
+    "productName": "Dorzolamide 2 % W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 215,
+    "productName": "Dorzolamide2 % W/V + Timolol 0.5 % W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 216,
+    "productName": "Doxophylline Injection 10 Mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Respiratory",
+    "packing": "5x10ml Amp"
+  },
+  {
+    "srNo": 217,
+    "productName": "Doxycycline For Injection 100 Mg/200 Mg",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 218,
+    "productName": "Doxycycline Hcl Inj. 100mg",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 219,
+    "productName": "Dried Aluminiumhydroxide, Magnesium Hydroxide, Magnesium Trisilicate, Sodium Alginate, Simethicone & Sodium Bicarbonate Suspension",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "200ml"
+  },
+  {
+    "srNo": 220,
+    "productName": "Drotaverine Hydrochloride Ip 40 Mg/2 Ml & 80 Mg/2ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x2ml Amp"
+  },
+  {
+    "srNo": 221,
+    "productName": "Duloxetine DR Capsules 30mg, 60mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "CNS",
+    "packing": "3x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 222,
+    "productName": "Edaravone Inj. 1.5mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "CNS",
+    "packing": "1x20ml Amp"
+  },
+  {
+    "srNo": 223,
+    "productName": "Empagliflozin + Linagliptin Tablets 10mg/5mg, 25mg/5mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Diabetology",
+    "packing": "9x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 224,
+    "productName": "Empagliflozin + Metformin Hcl Tablets 5mg/500mg, 5mg/1000mg, 12.5mg/500mg,12.5mg/1000mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Diabetology",
+    "packing": "6x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 225,
+    "productName": "Enalapril Maleate Tablets USP 10 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 226,
+    "productName": "Enalapril Maleate Tablets USP 20 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 227,
+    "productName": "Enalapril Maleate Tablets USP 5 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 228,
+    "productName": "Enoxaparin 40 Mg & 60 Mg",
+    "dosageType": "Pre- Filled Syringes",
+    "therapeuticUse": "Cardiology",
+    "packing": "Pfs"
+  },
+  {
+    "srNo": 229,
+    "productName": "Enteric Coated Duloxetine Capsules 30 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "CNS",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 230,
+    "productName": "Enteric Coated Rabeprazole Sodium 20mg & Levosulpiride 75mg Sustained Release Capsules",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 231,
+    "productName": "Erythromycin Estolate For Oral Suspension USP 125 Mg",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "60ml"
+  },
+  {
+    "srNo": 232,
+    "productName": "Erythromycin Estolate For Oral Suspension USP 250 Mg",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 233,
+    "productName": "Erythromycin Stearate Tablets BP 250 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 234,
+    "productName": "Escitalopram Tablets USP 10mg, 20mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "CNS",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 235,
+    "productName": "Esmolol Hydochloride Injection 100mg/10ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Cardiology",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 236,
+    "productName": "Esomeprazole Capsule 40 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 237,
+    "productName": "Esomeprazole Gasro-Resistant Tablets 40 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 238,
+    "productName": "Esomeprazole Magnesium Delayed Release Capsules USP 20 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 239,
+    "productName": "Esomeprazole Magnesium Delayed Release Capsules USP 40 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 240,
+    "productName": "Esomeprazole Sodium For Injection 40 Mg",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 241,
+    "productName": "Etophylline &Theophylline Injection 84.7 Mg & 25.3 Mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Respiratory",
+    "packing": "5x2ml Amp"
+  },
+  {
+    "srNo": 242,
+    "productName": "Ezetimibe & Rosuvastatin Tablets 10mg/10mg, 10mg/20mg,10mg/40mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister & 10x10 Alu-Alu Strip"
+  },
+  {
+    "srNo": 243,
+    "productName": "Ezetimibe & Simvastatin Tablets 10mg/10mg, 10mg/20mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 244,
+    "productName": "Famotidine Tablets USP 40 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 245,
+    "productName": "Febuxostat Tablets 40mg, 80mg, 160mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Diabetology",
+    "packing": "10x10 Alu-Pvc Blister & 10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 246,
+    "productName": "Felodipine ER Tablets USP 5mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 247,
+    "productName": "Fenofibrate Capsules USP 200 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 248,
+    "productName": "Fenofibrate Capsules USP 43mg, 130mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Cardiology",
+    "packing": "3x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 249,
+    "productName": "Ferric Ammonium Citrate ,Cyanocobalamin, Pyridoxine Hydrochloride ,Nicotinamide & Zinc Sulphate Syrup",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Gynecology",
+    "packing": "100ml, 200ml"
+  },
+  {
+    "srNo": 250,
+    "productName": "Ferric Ammonium Citrate ,Folic Acid & Vitamin B12 Syrup",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Gynecology",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 251,
+    "productName": "Flucloxacillin 500mg/1gm",
+    "dosageType": "Beta –Lactams / Carbapenem Injection",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "500mg / 1gm Vial With Wfi"
+  },
+  {
+    "srNo": 252,
+    "productName": "Flucloxacillin Capsules - 250 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Pvc Blister, Bulk Pack 500/1000 Hdpe"
+  },
+  {
+    "srNo": 253,
+    "productName": "Flucloxacillin Capsules - 500 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Pvc Blister, Bulk Pack 500/1000 Hdpe, 10x1x10 Alu Alu"
+  },
+  {
+    "srNo": 254,
+    "productName": "Flucloxacillin Oral Solution - 125 Mg",
+    "dosageType": "Dry Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "30,60,70,100 Ml - Pet / Hdpe / Glass Bottle"
+  },
+  {
+    "srNo": 255,
+    "productName": "Flucloxacillin Oral Solution - 250 Mg",
+    "dosageType": "Dry Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "30,60,70,100 Ml - Pet / Hdpe / Glass Bottle"
+  },
+  {
+    "srNo": 256,
+    "productName": "Fluconazole Oral Suspension BP 10 Mg/5ml",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 257,
+    "productName": "Fluconazole Capsules BP 150 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x1 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 258,
+    "productName": "Fluconazole Dusting Powder 2% W/W",
+    "dosageType": "Powder",
+    "therapeuticUse": "Dermatology",
+    "packing": "75gm"
+  },
+  {
+    "srNo": 259,
+    "productName": "Fluconazole For Oral Suspension USP 200 Mg",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 260,
+    "productName": "Fluconazole Tablets BP 200mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Dermatology",
+    "packing": "10x1x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 261,
+    "productName": "Fluorometholone 0.1%W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 262,
+    "productName": "Fluorometholone0.1 %W/V +Tobramycin 0.3% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 263,
+    "productName": "Flurbiprofen 0.3%W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml, 10ml"
+  },
+  {
+    "srNo": 264,
+    "productName": "Folic Acid Tablets BP 5mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Supplements",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 265,
+    "productName": "Furosemide Tablets BP 40 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "2x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 266,
+    "productName": "Fursemide Injection Ip 10 Mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x4ml Amp"
+  },
+  {
+    "srNo": 267,
+    "productName": "Gastro-Resistant Diclofenac Tablets BP 100 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 268,
+    "productName": "Gastro-Resistant Diclofenac Tablets BP 50 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 269,
+    "productName": "Gastro-Resistant Omeprazole Capsules B.P. 20 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 270,
+    "productName": "Gastro-Resistant Omeprazole Capsules B.P. 40 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 271,
+    "productName": "Gastro-Resistant Pantoprazole Tablets BP 40 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 272,
+    "productName": "Gatifloxacin 0.3% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 273,
+    "productName": "Gentamicin Sulphate Injection 40mg/Ml,80mg/2ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 274,
+    "productName": "Gentamicin 0.3% W/V +Boric Acid 1.5% W/V",
+    "dosageType": "Ear/Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 275,
+    "productName": "Gentamycin0.3%W/V+ Clotrimazole 1%W/V+ Lignocaine Hydrochloride 2%W/V + Beclomethasone Dipropionate 0.025%W/V",
+    "dosageType": "Ear Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 276,
+    "productName": "Glibenclamide Tablets BP 5 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Diabetology",
+    "packing": "5x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 277,
+    "productName": "Gliclazide Mr Tablets 30mg, 60mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Diabetology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 278,
+    "productName": "Glimepiride 4mg + Metformin Hydrochloride 1000mg Sustained Releasetablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Diabetology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 279,
+    "productName": "Glutathion For Injection 600 Mg",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Supplements",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 280,
+    "productName": "Glutathion Inj. 600mg",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Critical Care",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 281,
+    "productName": "Granisetron Inj.(3ml) 1mg/1ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Oncology",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 282,
+    "productName": "Haematinic Syrup Of Iron, Folic Acid & Vitamin B12.",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Gynecology",
+    "packing": "200ml"
+  },
+  {
+    "srNo": 283,
+    "productName": "Haloperidol Injection Ip 5mg/Ml&10 Mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "CNS",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 284,
+    "productName": "Heparin Sodium Inj. (5ml) 5000 Iu/Ml,1000iu/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Gynecology",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 285,
+    "productName": "Hydrochlorothiazide 12.5 Mg Tablets BP",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 286,
+    "productName": "Hydrochlorothiazide Tablets BP 12.5 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 287,
+    "productName": "Hydrocorticosone Sodium SuccinateInjection 100mg/ 500 Mg.",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 288,
+    "productName": "Hydrocortisone Ointment BP 1% W/W",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "25gm"
+  },
+  {
+    "srNo": 289,
+    "productName": "Hyoscine Butylbromide Injection 20 Mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 290,
+    "productName": "Hypromellose (Hydroxypropylmethylcellulose) 0.3%W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 291,
+    "productName": "Ibuprofen & Paracetamol Oral Suspension",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Pain Management",
+    "packing": "60ml, 100ml"
+  },
+  {
+    "srNo": 292,
+    "productName": "Ibuprofen 100mg & Paracetamol 162.5mg Oral Suspension",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Pain Management",
+    "packing": "60ml"
+  },
+  {
+    "srNo": 293,
+    "productName": "Ibuprofen 400mg & Paracetamol 500mg Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 294,
+    "productName": "Ibuprofen Tablets BP 200 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 295,
+    "productName": "Ibuprofen Tablets BP 400 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 296,
+    "productName": "Ibuprofen Tablets BP 600 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 297,
+    "productName": "Imipenem & Cilastatin For Inj. 1gm /2gm",
+    "dosageType": "Beta –Lactams / Carbapenem Injection",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "1gm/ 2gm Vial With Wfi"
+  },
+  {
+    "srNo": 298,
+    "productName": "Indapamide SR Tablets 1.5mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 299,
+    "productName": "Irbesartan Tablet USP 75mg, 150mg, 300mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "3x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 300,
+    "productName": "Iron Sucrose Injection(2.5ml,5ml) 20mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Gynecology",
+    "packing": "1x5ml Amp"
+  },
+  {
+    "srNo": 301,
+    "productName": "Isradipine Capsules 5mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Cardiology",
+    "packing": "3x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 302,
+    "productName": "Itraconazole Capsules BP 200 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 303,
+    "productName": "Itraconazole Dusting Powder 1% W/W",
+    "dosageType": "Powder",
+    "therapeuticUse": "Dermatology",
+    "packing": "75gm"
+  },
+  {
+    "srNo": 304,
+    "productName": "Ivabradine Tablets 5mg, 7.5mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "3x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 305,
+    "productName": "Ivermectin Tablets USP 12 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 306,
+    "productName": "Ketoconazole Cream BP 2% W/W",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 307,
+    "productName": "Ketoconazole Cream BP 20 Mg",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 308,
+    "productName": "Ketoconazole Dusting Powder 2 % W/W",
+    "dosageType": "Powder",
+    "therapeuticUse": "Dermatology",
+    "packing": "75gm"
+  },
+  {
+    "srNo": 309,
+    "productName": "Ketoconazole Tablets USP 200mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Dermatology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 310,
+    "productName": "Ketoprofen Injection 100mg/2ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "5x2ml Amp"
+  },
+  {
+    "srNo": 311,
+    "productName": "Ketorolac Tromethamine 0.4% W/V",
+    "dosageType": "Ear/Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 312,
+    "productName": "Ketorolac Tromethamine 0.5% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 313,
+    "productName": "Ketorolac Tromethamine 0.4 % W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 314,
+    "productName": "Ketorolac Tromethamine 0.5% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 315,
+    "productName": "Ketorolac Tromethamine0.4%W/V + Hydroxypropylmethylcellulose 0.15%W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 316,
+    "productName": "Ketrolac Tromethamine Injection Ip 30 Mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 317,
+    "productName": "Kit Of Aprepitant Capsules USP 80mg & 1 25mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "Kit Contains 2 Caps-80mg1 Cap-125mg"
+  },
+  {
+    "srNo": 318,
+    "productName": "L-Orinitine –L-Aspartate Inj.(10ml) 5gm/10 Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Critical Care",
+    "packing": "1x10ml Amp"
+  },
+  {
+    "srNo": 319,
+    "productName": "Labetalol Inj. 5mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Cardiology",
+    "packing": "2x4ml Amp"
+  },
+  {
+    "srNo": 320,
+    "productName": "Lacosamide Tablets 100mg, 150mg, 200mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "CNS",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 321,
+    "productName": "Lansoprazole For Injection 30 Mg.",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 322,
+    "productName": "Latanoprost & Timolol Ophthalmic Solution Latanoprost 50mcg+ Timolol 5mg",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "2.5ml"
+  },
+  {
+    "srNo": 323,
+    "productName": "Latanoprost Latanoprost 0.005% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "2.5ml"
+  },
+  {
+    "srNo": 324,
+    "productName": "Levetiracetam Injection USP 100 Mg./Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "CNS",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 325,
+    "productName": "Levocarnitine Inj.(5ml) 1gm/5ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "1x5ml Amp"
+  },
+  {
+    "srNo": 326,
+    "productName": "Levocetirizine Hydrochloride Syrup 2.5 Mg/5ml",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Respiratory",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 327,
+    "productName": "Levofloxacin Tablets USP 250 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 328,
+    "productName": "Levosulpiride Injection (2ml) 25 Mg/2 Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "CNS",
+    "packing": "5x2ml Amp"
+  },
+  {
+    "srNo": 329,
+    "productName": "Lidocaine & Prilocaine Gel",
+    "dosageType": "Gel",
+    "therapeuticUse": "Dermatology",
+    "packing": "10gm"
+  },
+  {
+    "srNo": 330,
+    "productName": "Ligocaine Injection Ip (1 Ml& 30 Ml Vial) 0.01",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anesthesiology",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 331,
+    "productName": "Lincomycin Capsules B.P. 150 Mg.",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 332,
+    "productName": "Lincomycin Injection USP 300 Mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 333,
+    "productName": "Loperamide Capsules BP 2 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 334,
+    "productName": "Loteprednol Etabonate 0.5 % W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 335,
+    "productName": "Mefenamic Acid Oral Suspension 50 Mg",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Pain Management",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 336,
+    "productName": "Mephentermine Sulphate Inj. 30mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Cardiology",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 337,
+    "productName": "Meropenem For Inj. 125mg/500mg/1000mg",
+    "dosageType": "Beta –Lactams / Carbapenem Injection",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "125mg/ 500mg / 1gm With Wfi"
+  },
+  {
+    "srNo": 338,
+    "productName": "Meropenem & Sulbactam For Inj. 1.5gm",
+    "dosageType": "Beta –Lactams / Carbapenem Injection",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "1.5gm Vial With Wfi"
+  },
+  {
+    "srNo": 339,
+    "productName": "Mesalamine Delayed Release Tablets USP 400 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 340,
+    "productName": "Mesalamine Delayed Release Tablets USP 800 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 341,
+    "productName": "Mesalamine Prolonged Release Tablets USP 1.2 Gm",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 342,
+    "productName": "Metformin Tablets BP 500 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Diabetology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 343,
+    "productName": "Metformin Tablets BP 850 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Diabetology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 344,
+    "productName": "Methylcobalamin Injection 1000mcg/2ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Supplements",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 345,
+    "productName": "Methylcobalamin Injection 1500mcg/2ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Supplements",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 346,
+    "productName": "Methylcobalamin Injection 2500mcg/2ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Supplements",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 347,
+    "productName": "Methylcobalamin Injection 500mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Supplements",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 348,
+    "productName": "Methylcobalamin Injection With Vitamins Methyl Cobalamin 1000mcg/2ml, +Vit.B6100mg/2ml+ Niacinamide 100mg/2ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Supplements",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 349,
+    "productName": "Methylcobalamin Injection With Vitamins Methyl Cobalamin 1500mcg/2ml, +Folic Acid 0.7mg/2ml + Niacinamide 12mg/2ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Supplements",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 350,
+    "productName": "Methylcobalamin Injection With Vitamins Methyl Cobalamin 1500mcg/2ml, +Vit.B6100mg/2ml+ Niacinamide 100mg/2ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Supplements",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 351,
+    "productName": "Methylprednisolone Sodium Succinate For Inj. 40mg/125mg/500mg/1000mg",
+    "dosageType": "Beta –Lactams / Carbapenem Injection",
+    "therapeuticUse": "Pain Management",
+    "packing": "40mg / 125mg / 500mg / 1gm With Wfi"
+  },
+  {
+    "srNo": 352,
+    "productName": "Methylprednisolone Sodium Succinate 40 Mg/125 Mg/500 Mg/1 Gm",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 353,
+    "productName": "Metronidazole Oral Suspension BP 100 Mg",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 354,
+    "productName": "Metronidazole Oral Suspension BP 125 Mg",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 355,
+    "productName": "Metronidazole Oral Suspension BP 200 Mg",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 356,
+    "productName": "Metronidazole Tablets BP 250 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 357,
+    "productName": "Metronidazole Tablets BP 500 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 358,
+    "productName": "Miconazole Cream BP 2% W/W",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 359,
+    "productName": "Miconazole Nitrate, Betamethasone & Neomycin Sulphate Cream",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 360,
+    "productName": "Miconazole Oral Gel 2% W/W",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 361,
+    "productName": "Micronised Purified Flavonoid Fraction 500mg Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 362,
+    "productName": "Milrinone Lactate Injection (10ml) 1mg/1ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Cardiology",
+    "packing": "1x10ml Amp"
+  },
+  {
+    "srNo": 363,
+    "productName": "Minocycline For Injection USP 100 Mg",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 364,
+    "productName": "Mirabegron ER & Solifenacin Tablets 25mg/25mg, 25mg/50mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Urology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 365,
+    "productName": "Mirabegron ER Tablets 25mg, 50mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Urology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 366,
+    "productName": "Montelukast Tablets BP 10 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Respiratory",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 367,
+    "productName": "Moxifloxacin 0.5% W/V + Betamethasone Sodium Phosphate 0.1% W/V + Hydroxy Propyl Methyl Cellulose 0.25% W/V",
+    "dosageType": "Ear/Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 368,
+    "productName": "Moxifloxacin 0.5% W/V + Methylprednisolone Acetate 1%W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 369,
+    "productName": "Moxifloxacin 0.5% W/V +Difluprednate 0.05% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 370,
+    "productName": "Moxifloxacin 0.5% W/V+ Prednisolone Acetate 1% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 371,
+    "productName": "Moxifloxacin 0.5% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 372,
+    "productName": "Moxifloxacin 0.5% W/V & Loteprednol Etabonate 0.5% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 373,
+    "productName": "Moxifloxacin 0.5% W/V + Bromfenac 0.09% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 374,
+    "productName": "Moxifloxacin 0.5% W/V+ Dexamethasone Sodium Phosphate 0.1% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 375,
+    "productName": "Moxifloxacin 0.5%W/V + Ketorolac Tromethamine0.5%W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 376,
+    "productName": "Moxifloxacin 0.5%W/V + Ketorolac Tromethamine0.5%W/V +Hpmc 0.25%W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 377,
+    "productName": "Multivitamin Syrup",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Supplements",
+    "packing": "100ml, 200ml"
+  },
+  {
+    "srNo": 378,
+    "productName": "Multivitamins Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Supplements",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 379,
+    "productName": "Multivittamin & Multimineral Syrup",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Supplements",
+    "packing": "100ml, 200ml"
+  },
+  {
+    "srNo": 380,
+    "productName": "Nandrolone Decanoate Injection 50mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "1x1ml Amp"
+  },
+  {
+    "srNo": 381,
+    "productName": "Nandrolone Phenylpropionate Injection 25mg/Ml , 50mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "1x1ml Amp"
+  },
+  {
+    "srNo": 382,
+    "productName": "Nandrolone Decanoate Injection 100mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "1x1ml Amp"
+  },
+  {
+    "srNo": 383,
+    "productName": "Nandrolone Decanoate Injection 25mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "1x1ml Amp"
+  },
+  {
+    "srNo": 384,
+    "productName": "Natamycin 5 % W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 385,
+    "productName": "Nebivolol & Hydrochlorothiazide Tablets 5mg/12.5mg, 5mg/25mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 386,
+    "productName": "Nebivolol Tablets 2.5mg , 5mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 387,
+    "productName": "Neomycin 0.35%W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml, 10ml"
+  },
+  {
+    "srNo": 388,
+    "productName": "Nepafenac 0.1% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 389,
+    "productName": "Nephazoline Hydrochloride 0.056% W/V+ Chlorpheniramine Maleate0.01% W/V+ Boric Acid1.25% W/V+ Zinc Sulphate0.12% W/V, Sodium Chloride0.05% W/V+ Hpmc0.25% W/V+ Phenyl Mercuric Acid0.001% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 390,
+    "productName": "Netilmicin Sulphate Injection 25mg/Ml , 50mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "1x1ml Amp"
+  },
+  {
+    "srNo": 391,
+    "productName": "Netilmicin Sulphate Injection100mg/Ml, /200mg/Ml ,300mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "1x1ml Amp"
+  },
+  {
+    "srNo": 392,
+    "productName": "Nimodipine Injection 10mg/50ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "CNS",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 393,
+    "productName": "Nimodipine Injection 10mg/50ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "CNS",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 394,
+    "productName": "Nitrofurantoin Capsules USP 25mg, 50mg, 1 00mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "3x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 395,
+    "productName": "Nitroglycerin Injection Ip 5",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Cardiology",
+    "packing": "5x5ml Amp"
+  },
+  {
+    "srNo": 396,
+    "productName": "Noradrenaline Bitartrate Injection 2mg/Ml-2ml,4ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Critical Care",
+    "packing": "5x2ml Amp"
+  },
+  {
+    "srNo": 397,
+    "productName": "Noradrenaline Injection 4mg/2ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Critical Care",
+    "packing": "2x2ml Amp"
+  },
+  {
+    "srNo": 398,
+    "productName": "Norfloxacin 0.3%W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 399,
+    "productName": "Octreotide Acetate Inj. 50 Mcg/Ml / 100mcg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Oncology",
+    "packing": "1x1ml Amp"
+  },
+  {
+    "srNo": 400,
+    "productName": "Ofloxacin 0.3% W/V+ Prednisolone Acetate 1% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml, 10ml"
+  },
+  {
+    "srNo": 401,
+    "productName": "Ofloxacin 0.3% W/V + Hydroxy Propyl Methyl Cellulose 0.25% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 402,
+    "productName": "Ofloxacin 0.3%W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml, 10ml"
+  },
+  {
+    "srNo": 403,
+    "productName": "Ofloxacin 0.3%W/V+ Beclomethasone Dipropionate 0.025%W/V +Clotrimazole 0.1%W/V + LignocaineHydrochloride 2 %W/V",
+    "dosageType": "Ear Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 404,
+    "productName": "Ofloxacin 200mg & Ornidazole 500mg Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 405,
+    "productName": "Olmesartan Medoxomil & S-Amlodipine Tablets 20mg/2.5mg, 20mg/5mg,40mg/2.5mg, 40mg/5mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 406,
+    "productName": "Olmesartan Medoxomil & Hydrochlorothiazide Tablets 20mg/12.5mg, 40mg/12.5mg, 40mg/25Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 407,
+    "productName": "Olmesartan Medoxomil Tablets USP 20mg, 40mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 408,
+    "productName": "Olopatadine 0.1% W/V& Ketorolac Tromethamine 0.4% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 409,
+    "productName": "Olopatadine Ophthalmic 0.1%W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 410,
+    "productName": "Olopatadine Ophthalmic 0.2%W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 411,
+    "productName": "Omeprazole Delayed Release Capsules USP 20 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 412,
+    "productName": "Omeprazole Injection 40 Mg.",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 413,
+    "productName": "Ondansetron & Ranitidine Injection(Combi Pack) Ondansetron 2mg/Ml &Ranitidine 25mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "2x2ml Amp"
+  },
+  {
+    "srNo": 414,
+    "productName": "Ondansetron Injection(2ml,10 Ml Vial) 2mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x2ml Amp"
+  },
+  {
+    "srNo": 415,
+    "productName": "Oral Rehydration Salts BP",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 416,
+    "productName": "Orlistat Capsules 60 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 417,
+    "productName": "Oxymetazoline Hydrochloride Nasal Solution U.S.P (0.05% ) Oxymetazoline Hydrochloride 0.05%",
+    "dosageType": "Nasal Drops / Spray",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 418,
+    "productName": "Paediatric Co-Trimoxazole Oral Suspension BP",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 419,
+    "productName": "Paediatric Paracetamol Oral Suspension BP 120 Mg/ 5ml",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Pain Management",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 420,
+    "productName": "Paediatric Paracetamol Oral Suspension BP 125 Mg/ 5ml",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Pain Management",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 421,
+    "productName": "Paediatric Paracetamol Oral Suspension BP 250mg/ 5ml",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Pain Management",
+    "packing": "60ml, 100ml"
+  },
+  {
+    "srNo": 422,
+    "productName": "Pantoprazole For Injection 40mg",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 423,
+    "productName": "Pantoprazole Sodium Capsules 40 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 424,
+    "productName": "Pantoprazole Sodium 40mg Enteric Coated & Domperidone 30mg Sustained Release Capsules",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 425,
+    "productName": "Paracetamol 325mg ,Phenylephrine Hydrochloride 5mg & Cetirizine Di-Hydrochloride 5mg & Caffeine 30mg Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 426,
+    "productName": "Paracetamol 325mg, Caffeine 30mg & Diclofenac Sodium 50mg Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 427,
+    "productName": "Paracetamol 500mg ,Phenylephrine Hydrochloride 5mg & Chlorpheniramine Maleate 2mg & Caffeine 30mg Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 428,
+    "productName": "Paracetamol 500mg,Phenylephrine Hydrochloride 5mg & Chlorpheniramine Maleate 2mg Tablet",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 429,
+    "productName": "Paracetamol Oral Suspension BP 250mg/ 5ml",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Pain Management",
+    "packing": "60ml, 100ml"
+  },
+  {
+    "srNo": 430,
+    "productName": "Paracetamol Tablets BP 1000 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 431,
+    "productName": "Paracetamol Tablets BP 500 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 432,
+    "productName": "Paracetamol Tablets BP 650 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 433,
+    "productName": "Paracetamol, Phenylephrine Hcl, Chlorpheniramine Maleate Suspension",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Pain Management",
+    "packing": "60ml, 100ml"
+  },
+  {
+    "srNo": 434,
+    "productName": "Paracetamol, Phenylephrine Hcl, Chlorpheniramine Maleate Syrup",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Pain Management",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 435,
+    "productName": "Paracetamol, Phenylephrine Hydrochloride & Chlorpheniramine Maleate Suspension",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Pain Management",
+    "packing": "60ml, 100ml"
+  },
+  {
+    "srNo": 436,
+    "productName": "Paradichlorobenzene2.0% W/V + Benzocaine 2.7% W/V+Chlorobutol 5.0% W/V + Turpentine Oil 15% W/V",
+    "dosageType": "Ear Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 437,
+    "productName": "Paroxetine Tablets USP 20mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "CNS",
+    "packing": "10x10 Alu-Alu Blister & 10x10 Alu-Alu Strip"
+  },
+  {
+    "srNo": 438,
+    "productName": "Perindopril Arginine & Amlodipine Tablets 5/5mg, 10/5mg, 5/10mg,10/10mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "3x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 439,
+    "productName": "Phenoxymethyl Penicillin (Pencillin V) Oral Suspension Ip/BP",
+    "dosageType": "Dry Syrup",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "30,60,70,100 Ml - Pet / Hdpe / Glass Bottle"
+  },
+  {
+    "srNo": 440,
+    "productName": "Phenytoin Sodium Injection USP 50 Mg./Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "CNS",
+    "packing": "10x2ml Amp"
+  },
+  {
+    "srNo": 441,
+    "productName": "Piperacillin & Tazobactam For Inj. 1.125gm/2.25gm/4.5gm",
+    "dosageType": "Beta –Lactams / Carbapenem Injection",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "1.125gm / 2.25gm / 4.5gm Vial With Wfi"
+  },
+  {
+    "srNo": 442,
+    "productName": "Piracetam Injection 200mg /Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "CNS",
+    "packing": "10x5ml Amp, Vial"
+  },
+  {
+    "srNo": 443,
+    "productName": "Piracetam Tablets 400 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "CNS",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 444,
+    "productName": "Piracetam Tablets 800 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "CNS",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 445,
+    "productName": "Pirfenidone Capsules 267mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Respiratory",
+    "packing": "3x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 446,
+    "productName": "Pirfenidone Tablets 200mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Respiratory",
+    "packing": "3x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 447,
+    "productName": "Piroxicam Capsules BP 20 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 448,
+    "productName": "Piroxicam Injection Ip 20 Mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x2ml Amp"
+  },
+  {
+    "srNo": 449,
+    "productName": "Polidocanol Injection 30 Mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Dermatology",
+    "packing": "2x2ml Amp"
+  },
+  {
+    "srNo": 450,
+    "productName": "Polyethylene Glycol 400 0.4%W/V + Propylene Glycol 0.3%W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 451,
+    "productName": "Polymyxin B For Inj. 5,00,000 Iu",
+    "dosageType": "Beta –Lactams / Carbapenem Injection",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "5,00,000 Iu With Wfi"
+  },
+  {
+    "srNo": 452,
+    "productName": "Polymyxin B Inj. 500000 Iu",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 453,
+    "productName": "Potassium Chloride Injection Ip 0.15",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Critical Care",
+    "packing": "5x10ml Amp"
+  },
+  {
+    "srNo": 454,
+    "productName": "Potassium Iodide 3.3% W/V+ Sodium Chloride 0.83% W/V+ Calcium Chloride 1 % W/V + Chlorobutol1% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 455,
+    "productName": "Povidone Iodine Ointment USP 10% W/W",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 456,
+    "productName": "Prednisolone Sodium Phosphate 0.5% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 457,
+    "productName": "Prednisolone Sodium Phosphate 1 % W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 458,
+    "productName": "Prednisolone Sodium Phosphate Oral Solution BP 15 Mg /5ml",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Pain Management",
+    "packing": "60ml, 100ml"
+  },
+  {
+    "srNo": 459,
+    "productName": "Prednisolone Tablets BP 10 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Dermatology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 460,
+    "productName": "Prednisolone Tablets BP 5 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Dermatology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 461,
+    "productName": "Pregabalin & Methylcobalamin Capsules 75mg + 0.75mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Pain Management",
+    "packing": "3x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 462,
+    "productName": "Pregabalin Capsules BP 25mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 463,
+    "productName": "Pregabalin Capsules BP 75mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 464,
+    "productName": "Pregabalin SR Tablets 75mg, 150mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "CNS",
+    "packing": "3x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 465,
+    "productName": "Pregabalin Tablets 75 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "CNS",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 466,
+    "productName": "Prolonged Release Mesalazinetablets BP 500 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 467,
+    "productName": "Prolonged-Release Nifedipine Tablets BP 10 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 468,
+    "productName": "Prolonged-Release Nifedipine Tablets BP 20 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 469,
+    "productName": "Promethazine Hydrochloride 25 Mg Tablets USP",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Respiratory",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 470,
+    "productName": "Promethazine Oral Solution BP 5 Mg/ 5ml",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Respiratory",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 471,
+    "productName": "Propofol Injection 20 Ml 10 Mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anesthesiology",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 472,
+    "productName": "Protamine Sulphate Injection 10mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Critical Care",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 473,
+    "productName": "Pyridoxine Tablets BP 100 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Supplements",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 474,
+    "productName": "Rabeprazole For Injection 20mg",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 475,
+    "productName": "Rabeprazole Sodium 20mg Enteric Coated & Domperidone 30mg Sustain Release Capsules",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 476,
+    "productName": "Rabeprazole Sodium Tablets 20 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 477,
+    "productName": "Ramipril 5mg & Hydrochlorothiazide 12.5mg Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 478,
+    "productName": "Ramipril Tablets BP 10 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 479,
+    "productName": "Ramipril Tablets BP 5 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 480,
+    "productName": "Ramipril XR Tablets 7.5mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "3x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 481,
+    "productName": "Ranitidine Injection 25mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Gastroenterology",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 482,
+    "productName": "Ranolazine ER Tablets 500mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "3x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 483,
+    "productName": "Ranolazine Extended Release Tablets 500 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 484,
+    "productName": "Rifaximin Dispersible Tablets 200 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 485,
+    "productName": "Rifaximin Tablets 200 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 486,
+    "productName": "Rivaroxaban Tablets 2.5mg, 10mg, 15mg, 20mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "3x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 487,
+    "productName": "Rosuvastatin Tablets 10",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 488,
+    "productName": "Rosuvastatin tablets 10mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 489,
+    "productName": "Rosuvastatin Tablets 20mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "10x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 490,
+    "productName": "Roxithromycin Tablets 150 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 491,
+    "productName": "Sacubitril + Valsartan Tablets 24mg/26mg, 49mg/51 Mg,97mg/103mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "3x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 492,
+    "productName": "Salbutamol Oral Solution BP 2 Mg",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Respiratory",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 493,
+    "productName": "Salbutamol Tablets BP 2 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Respiratory",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 494,
+    "productName": "Salbutamol Tablets BP 4 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Respiratory",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 495,
+    "productName": "Sildenafil 100mg + Dapoxetine 60mg Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Urology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 496,
+    "productName": "Sildenafil Tablets BP 100 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Urology",
+    "packing": "25x1x4 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 497,
+    "productName": "Sildenafil Tablets BP 50 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Urology",
+    "packing": "25x1x4 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 498,
+    "productName": "Silver Sulfadiazine Cream USP 1% W/W",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 499,
+    "productName": "Sitagliptin Phosphate & Metformin Hcl Tablets 50mg/500 Mg, 50mg/850mg,50mg/1000mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Diabetology",
+    "packing": "3x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 500,
+    "productName": "Sitagliptin Phosphate Tablets USP 25mg, 50mg, 100mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Diabetology",
+    "packing": "3x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 501,
+    "productName": "Sodium Bicarbonate Injection 5%W/V",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Critical Care",
+    "packing": "5x25ml Amp"
+  },
+  {
+    "srNo": 502,
+    "productName": "Sodium Valproate Injection Ip 20 Mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "CNS",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 503,
+    "productName": "Sodium Carboxymethylcellulose0.5 % W/V+N-Acetyl Carnosine1.0 % W/V + Glycerine 0.5 % W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 504,
+    "productName": "Sodium Chloride Inhalation Solution 0.65%W/V",
+    "dosageType": "Nasal Drops / Spray",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 505,
+    "productName": "Sodium Chloride Ophthalmic Solution 5.0 % W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 506,
+    "productName": "Sodium Hyaluronate 0.1%W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 507,
+    "productName": "Spironolactone Tablet BP 25mg , 100mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "3x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 508,
+    "productName": "Sulbutamol Injection 250& 500 Mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Respiratory",
+    "packing": "10x1ml Amp"
+  },
+  {
+    "srNo": 509,
+    "productName": "Tadalafil 20mg + Dapoxetine 60mg Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Urology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 510,
+    "productName": "Tadalafil Tablets 20 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Urology",
+    "packing": "25x1x2 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 511,
+    "productName": "Teicoplanin Injection Ip 200mg/400mg.",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 512,
+    "productName": "Telmisartan & Hydrochlorothiazide Tablets 40mg/12.5mg, 80mg/12.5mg 80mg/25mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "3x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 513,
+    "productName": "Telmisartan Tablets 20mg, 40mg, 80mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "3x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 514,
+    "productName": "Terbinafine Tablets BP 250 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Dermatology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 515,
+    "productName": "Terbutaline Sulphate, Bromhexine Hydrochloride & Guaiphenesin Syrup",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Respiratory",
+    "packing": "100ml"
+  },
+  {
+    "srNo": 516,
+    "productName": "Terlipressin Inj. 1mg/10ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Critical Care",
+    "packing": "1x10ml, 5x10ml Amp"
+  },
+  {
+    "srNo": 517,
+    "productName": "Tetracycline Capsules B.P. 250 Mg.",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 518,
+    "productName": "Thiamine Inj. 100mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Supplements",
+    "packing": "5x2ml Amp"
+  },
+  {
+    "srNo": 519,
+    "productName": "Thiamine Injection Ip 100 Mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Supplements",
+    "packing": "10x2ml Amp"
+  },
+  {
+    "srNo": 520,
+    "productName": "Thiamine Tablet BP 75 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Supplements",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 521,
+    "productName": "Thiocolchicosid Inj. 4mg/2ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "5x2ml Amp"
+  },
+  {
+    "srNo": 522,
+    "productName": "Thiocolchicoside Injection 4mg/2ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "5x2ml Amp"
+  },
+  {
+    "srNo": 523,
+    "productName": "Thiopentone Injection Ip 250 Mg/500mg/1gm/5 Mg",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Anesthesiology",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 524,
+    "productName": "Ticagrelor Tablets 60mg,90mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "3x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 525,
+    "productName": "Ticarcillin &Clavulanic Acid Inj. 3.1gm",
+    "dosageType": "Beta –Lactams / Carbapenem Injection",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "3.1gm Vial With Wfi"
+  },
+  {
+    "srNo": 526,
+    "productName": "Tigecycline For Inj. 50mg",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 527,
+    "productName": "Tigecycline For Injection USP 50 Mg",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 528,
+    "productName": "Timolol 0.25%W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 529,
+    "productName": "Timolol 0.5%W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 530,
+    "productName": "Tobamycin Eye /Ear Drops 0.3% W/V",
+    "dosageType": "Ear/Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 531,
+    "productName": "Tobramycin Sulphate Injection(2ml) 40mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 532,
+    "productName": "Tolterodine Tartrate Sustained /extended Release Capsules 4 Mg",
+    "dosageType": "Capsule",
+    "therapeuticUse": "Urology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 533,
+    "productName": "Tolterodine Tartrate Sustained Release Tablets 2 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Urology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 534,
+    "productName": "Topiramate Tablets USP 25mg, 50mg, 100mg, 200mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "CNS",
+    "packing": "3x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 535,
+    "productName": "Tramadol Hcl Injection (1ml,2ml) 50mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Pain Management",
+    "packing": "10x2ml Amp"
+  },
+  {
+    "srNo": 536,
+    "productName": "Tranexamic Acid Injection (5ml) 500mg/5ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Gynecology",
+    "packing": "5x5ml Amp"
+  },
+  {
+    "srNo": 537,
+    "productName": "Tranexamic Acid Tablets BP 500 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Gynecology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 538,
+    "productName": "Travoprost 40mcg",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "3ml"
+  },
+  {
+    "srNo": 539,
+    "productName": "Travoprost 40mcg + Timolol 5mg",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "2.5ml / 3ml"
+  },
+  {
+    "srNo": 540,
+    "productName": "Triamcinolone Acetonide Injection 10mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Dermatology",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 541,
+    "productName": "Triamcinolone Acetonide Injection 40mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Dermatology",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 542,
+    "productName": "Trimethoprim & Sulphamethoxazole Injection Trimethoprim 80mg/5ml & Sulphamethoxazole 400mg/5ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 543,
+    "productName": "Trimethoprim 80mg & Sulfamethoxazole 400mg Tablets BP",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 544,
+    "productName": "Tropicamide 0.5% W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 545,
+    "productName": "Tropicamide 1 % W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 546,
+    "productName": "Tropicamide 0.8 W/V",
+    "dosageType": "Eye Drops",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "5ml"
+  },
+  {
+    "srNo": 547,
+    "productName": "Valsartan & Hydrochlorothiazide Tablets USP 80mg/12.5mg,160mg/12 5Mg, 320mg/12.5mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "3x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 548,
+    "productName": "Valsartan Tablets USP 40mg, 80mg, 160mg, 320mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Cardiology",
+    "packing": "3x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 549,
+    "productName": "Vancomycin Hcl For Injection 250mg/500mg/1000mg",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 550,
+    "productName": "Vardenafil 20mg &Dapoxetine 60mg Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Urology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 551,
+    "productName": "Vardenafil Tablets 20 Mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Urology",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 552,
+    "productName": "Vasopressin 20 Mg/Ml",
+    "dosageType": "Pre- Filled Syringes",
+    "therapeuticUse": "Critical Care",
+    "packing": "Pfs"
+  },
+  {
+    "srNo": 553,
+    "productName": "Vasopressin Inj. 20 Units /Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Critical Care",
+    "packing": "5x1ml Amp"
+  },
+  {
+    "srNo": 554,
+    "productName": "Verapamil Injection 2.5mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Cardiology",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 555,
+    "productName": "Vildagliptin & Metformin Tablets 50mg/500mg, 50mg/100mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Diabetology",
+    "packing": "3x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 556,
+    "productName": "Vildagliptin Tablets 50mg, 100mg",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Diabetology",
+    "packing": "3x10 Alu-Alu Blister"
+  },
+  {
+    "srNo": 557,
+    "productName": "Vitamin B Complex Syrup",
+    "dosageType": "Suspension/Syrup",
+    "therapeuticUse": "Supplements",
+    "packing": "100ml, 200ml"
+  },
+  {
+    "srNo": 558,
+    "productName": "Vitamin B Complex Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Supplements",
+    "packing": "10x10 Alu-Pvc Blister"
+  },
+  {
+    "srNo": 559,
+    "productName": "Vitamin C 500mg & Zinc 10mg Chewable Tablets",
+    "dosageType": "Tablet",
+    "therapeuticUse": "Supplements",
+    "packing": "3x10 Alu-Pvc Blister, 30 Tab In Jar"
+  },
+  {
+    "srNo": 560,
+    "productName": "Vitamin D3 Injection(6,00,000 I.U) 15mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Supplements",
+    "packing": "5x1ml Amp"
+  },
+  {
+    "srNo": 561,
+    "productName": "Voriconazole Injection Ip 200 Mg",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 562,
+    "productName": "White Soft Paraffin & Light Liquid Paraffin & Emulsifying Wax Cream",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 563,
+    "productName": "Xylometazoline Nasal Drops 0.05%W/V",
+    "dosageType": "Nasal Drops / Spray",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 564,
+    "productName": "Xylometazoline Nasal Drops 0.1%W/V",
+    "dosageType": "Nasal Drops / Spray",
+    "therapeuticUse": "Opthal & ENT",
+    "packing": "10ml"
+  },
+  {
+    "srNo": 565,
+    "productName": "Zinc Chloride Injection Ip 0.25 %W/V",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Supplements",
+    "packing": "Vial"
+  },
+  {
+    "srNo": 566,
+    "productName": "Zinc Cream BP 15% W/W",
+    "dosageType": "Cream",
+    "therapeuticUse": "Dermatology",
+    "packing": "30gm"
+  },
+  {
+    "srNo": 567,
+    "productName": "Α-Β Arteether Injection 150mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "3x2ml Amp"
+  },
+  {
+    "srNo": 568,
+    "productName": "Α-Β Arteether Injection 75mg/Ml",
+    "dosageType": "General Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "3x2ml Amp"
+  },
+  {
+    "srNo": 569,
+    "productName": "Polymyxin B For Injection USP 500000 Iu",
+    "dosageType": "Dry Powder Injections",
+    "therapeuticUse": "Anti-Infectives",
+    "packing": "Vial"
+  }
+]
